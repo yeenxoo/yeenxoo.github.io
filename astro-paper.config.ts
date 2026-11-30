@@ -2,7 +2,7 @@ import { defineAstroPaperConfig } from "./src/types/config";
 
 export default defineAstroPaperConfig({
   site: {
-    url: "https://yeenxoo.github.io/",
+    url: "https://enzohuang.me/",
     title: "Enzo's Notes",
     description: "我的學習筆記。",
     author: "Enzo",
