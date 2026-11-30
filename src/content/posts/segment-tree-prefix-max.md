@@ -1,6 +1,6 @@
 ---
 pubDatetime: 2026-11-30T20:00:00+08:00
-title: 單側遞迴技巧
+title: 線段樹維護前綴極值
 featured: false
 draft: false
 tags:
