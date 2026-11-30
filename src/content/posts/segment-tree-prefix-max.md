@@ -60,7 +60,7 @@ calc 直接掃區間是 $O(\text{長度})$，下面讓它變成 $O(\log n)$。
 
 下兩張圖中，虛線左邊是左子樹、右邊是右子樹，紅線是 $v$。
 
-### 情況一：$\text{mx}_{\text{左}} \le v$
+### 情況一：左子樹最大值 ≤ v
 
 ![v = 4，左子樹 2 4 3 1 全被擋住，右子樹看得到 5 和 7](/posts/segment-tree-prefix-max/case-left-blocked.svg)
 
@@ -72,7 +72,7 @@ $$
 
 例：$v = 4$，左邊 $2, 4, 3, 1$ 都看不到，右邊看得到 $5, 7$，答案 2。
 
-### 情況二：$\text{mx}_{\text{左}} > v$
+### 情況二：左子樹最大值 > v
 
 ![v = 2，左子樹看得到 3 和 6，右子樹被 6 擋住後只剩 7 看得到](/posts/segment-tree-prefix-max/case-right-fixed.svg)
 
