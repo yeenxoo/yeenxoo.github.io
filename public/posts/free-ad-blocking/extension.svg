@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 240" width="720" height="240" font-family="system-ui, -apple-system, 'Noto Sans TC', 'Noto Sans CJK TC', sans-serif"><rect width="720" height="240" fill="#fff"/>
+<defs><marker id="a" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#333"/></marker><marker id="r" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#c74440"/></marker></defs>
+<rect x="20" y="10" width="440" height="220" rx="8" fill="#eef3f9" stroke="#333" stroke-width="1.6" stroke-dasharray="6 4"/>
+<text x="34" y="34" font-size="14" text-anchor="start" fill="#8a8a8a">裝置</text>
+<rect x="40" y="45" width="400" height="170" rx="8" fill="#fff" stroke="#333" stroke-width="1.6"/>
+<text x="56" y="68" font-size="15" text-anchor="start" fill="#333">瀏覽器</text>
+<rect x="56" y="80" width="200" height="122" rx="4" fill="#fff" stroke="#d9d9d9" stroke-width="1.4"/>
+<rect x="68" y="94" width="140.8" height="7" rx="3" fill="#d9d9d9"/>
+<rect x="68" y="110" width="167.2" height="7" rx="3" fill="#d9d9d9"/>
+<rect x="68" y="126" width="105.6" height="7" rx="3" fill="#d9d9d9"/>
+<rect x="68" y="146" width="176" height="44" rx="3" fill="#fbeceb" stroke="#c74440" stroke-width="1.4" stroke-dasharray="5 3"/>
+<path d="M148.0 160.0L164.0 176.0M164.0 160.0L148.0 176.0" stroke="#c74440" stroke-width="3.5" stroke-linecap="round"/>
+<rect x="300" y="95" width="120" height="110" rx="8" fill="#eef3f9" stroke="#2d70b3" stroke-width="1.6"/>
+<text x="360.0" y="156.0" font-size="16" text-anchor="middle" fill="#333">擴充</text>
+<rect x="540" y="95" width="160" height="56" rx="8" fill="#fff" stroke="#333" stroke-width="1.6"/>
+<text x="620.0" y="129.0" font-size="16" text-anchor="middle" fill="#333">網站</text>
+<rect x="540" y="165" width="160" height="56" rx="8" fill="#fbeceb" stroke="#c74440" stroke-width="1.6"/>
+<text x="620.0" y="199.0" font-size="16" text-anchor="middle" fill="#333">廣告伺服器</text>
+<polyline points="420,123 538,123" fill="none" stroke="#333" stroke-width="1.8" marker-end="url(#a)"/>
+<polyline points="420,193 538,193" fill="none" stroke="#c74440" stroke-width="1.8" stroke-dasharray="6 4"/>
+<path d="M433 184L451 202M451 184L433 202" stroke="#c74440" stroke-width="3.5" stroke-linecap="round"/>
+</svg>
